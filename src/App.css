@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: #1e1e1e;
+  color: rgb(18, 225, 218);
+  font-family: sans-serif;
+}
+
+nav {
+  background: #2c2c2c;
+  padding: 10px;
+  width: 100%;
+}
+
+nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: rgb(246, 10, 10);
+}
+
+.post-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  padding: 20px;
+  justify-content: flex-start;
+}
+
+.post-card {
+  flex: 1 1 calc(25% - 20px);
+  max-width: calc(25% - 20px);
+  background: #2c2c2c;
+  border: 1px solid #555;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  background: #333;
+}
+
+.post-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+.post-detail-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #1e1e1e;
+  margin-top: 20px;
+}
+
+.post-detail {
+  width: 100%;
+  max-width: 900px;
+  background: #2c2c2c;
+  color: #e8e8e8;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+  padding: 40px;
+}
+
+.post-detail img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 24px 0;
+}
+
+.post-detail h2 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+  color: rgb(18, 225, 218);
+  text-align: center;
+}
+
+.post-detail p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+.post-detail strong {
+  color: rgb(18, 225, 218);
+}
+
+.post-detail .actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.post-detail a {
+  color: rgb(246, 10, 10);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.post-detail a:hover {
+  text-decoration: underline;
+  color: rgb(255, 90, 90);
+}
+.edit-post-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px;
+  min-height: 100vh;
+  background-color: #1e1e1e;
+}
+
+.edit-post-card {
+  background: #2c2c2c;
+  padding: 20px 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.edit-post-card h2 {
+  color: rgb(18, 225, 218);
+  margin-bottom: 20px;
+}
+
+.edit-post-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.edit-post-card label {
+  color: #ddd;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.edit-post-card input,
+.edit-post-card textarea {
+  background: #1e1e1e;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.edit-post-card button {
+  background: rgb(18, 225, 218);
+  color: #1e1e1e;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.edit-post-card button:hover {
+  background: rgb(0, 200, 190);
+}
